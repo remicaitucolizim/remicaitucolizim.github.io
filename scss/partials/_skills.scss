@@ -165,10 +165,10 @@
   }
 }
 
-.skill-note {
+.skill-certif {
   display: flex;
-  width: fit-content;
   align-items: center;
+  width: fit-content;
   gap: 12px;
   margin-top: 20px;
   padding: 12px 16px 12px 12px;
@@ -178,7 +178,7 @@
   box-shadow: 3px 3px 0 var(--shadow);
 
   &__drawing {
-    width: 34px;
+    width: 62px;
     height: 34px;
     flex: 0 0 auto;
     fill: none;

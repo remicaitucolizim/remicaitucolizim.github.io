@@ -6,6 +6,7 @@
   font-display: swap;
 }
 
+/*
 @font-face {
   font-family: "Atkinson Hyperlegible Full";
   src: url("fonts/atkinson-hyperlegible-full-400-normal.woff2") format("woff2");
@@ -13,6 +14,7 @@
   font-style: normal;
   font-display: swap;
 }
+*/
 
 :root {
   --bg: #1e2326;
@@ -35,13 +37,15 @@
   --radius: 12px;
   --max: 1100px;
   --mono: "SFMono-Regular", "Cascadia Code", "Roboto Mono", Consolas, monospace;
-  --sans: "Atkinson Hyperlegible Minimal", Verdana, Ubuntu, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: "Atkinson Hyperlegible Minimal", "Atkinson Hyperlegible Regular", Verdana, Ubuntu, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color-scheme: dark;
 }
 
+/*
 .font-full {
-  --sans: "Atkinson Hyperlegible Full", Verdana, Ubuntu, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: "Atkinson Hyperlegible Regular", "Atkinson Hyperlegible Full", Verdana, Ubuntu, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
+*/
 
 [data-theme="light"] {
   --bg: #eae7da;

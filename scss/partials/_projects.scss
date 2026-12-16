@@ -5,10 +5,10 @@
 
   .card {
     &:hover {
-      transform: translateY(-4px) rotate(-0.25deg);
+      transform: translateY(-5px) rotate(-0.5deg);
       border-color: var(--border-strong);
       background: var(--card-hover);
-      box-shadow: 4px 5px 0 var(--shadow);
+      box-shadow: 4px 6px 0 var(--shadow);
     }
 
     &:focus-visible {
